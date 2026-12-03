@@ -3,8 +3,8 @@ class Markitdown < Formula
 
   desc "Convert files to Markdown for LLMs and text analysis"
   homepage "https://github.com/microsoft/markitdown"
-  url "https://files.pythonhosted.org/packages/f4/e3/035166ffa9b79c432693e3467f15a0208d863a4b74ca0ef7f40dfd9c5dcd/markitdown-0.1.9.tar.gz"
-  sha256 "8f692236fc104b9251e1b86bdea969c6a1617174fe37eebb78ac6fa62a2894f0"
+  url "https://files.pythonhosted.org/packages/74/09/20677a07dc799b77f389839834c0b28d6da2ae9aba56cdbee501a4174edd/markitdown-0.1.10.tar.gz"
+  sha256 "2af6250d8d3abc481523575902fb56e44cebf304c985c714e0775c85835a565f"
   license "MIT"
 
   depends_on "python@3.13"
