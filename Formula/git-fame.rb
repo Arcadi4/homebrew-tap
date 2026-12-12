@@ -15,8 +15,8 @@ class GitFame < Formula
   end
 
   resource "shtab" do
-    url "https://files.pythonhosted.org/packages/a7/b1/ba6b6acb7c792d9eff507525a48b1c50c8d3bac5dd44c6f68ddc6782e05d/shtab-1.14.1.tar.gz"
-    sha256 "b05d36b83f4ac8887efae49c722f4feaa5b5529c700c365646ed78975cedd17b"
+    url "https://files.pythonhosted.org/packages/71/00/7c5fad5dd716e8538865d10a82b56f877efc9005ab31afdb7a9b5b6ed04f/shtab-1.14.2.tar.gz"
+    sha256 "6e08308e8506a01c94aae409315c3267db9a070c479c911f0f8b3c4eb4ffaa4d"
   end
 
   resource "tabulate" do
