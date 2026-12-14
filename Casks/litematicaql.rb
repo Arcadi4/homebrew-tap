@@ -1,9 +1,9 @@
 cask "litematicaql" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.5.6"
-  sha256 arm:   "34c131dceb0a9dff9c94d7c3461dd81311dad6e890efc45581fbb55c4e843b39",
-         intel: "ec104914ee93119305627ce485aab44c08ea3fc14f032e580d64471710c6a9d9"
+  version "1.5.7"
+  sha256 arm:   "a1d36c8dbc3bb44f8e5acf5b1b7d47a90e2e37a62cf13cb016f36d7a191a4695",
+         intel: "09054a963a8490ffd62d276b6c8bbf4f6409ef245221d93deb198468c78acb7f"
 
   # Packages are built by `just release`, which names the archives with the bare
   # version even though the tag keeps its leading v. The Cloudflare mirror serves
